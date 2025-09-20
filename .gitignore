@@ -6,3 +6,4 @@ data/
 checkpoints/
 spark-warehouse/
 .derby/
+.DS_Store
